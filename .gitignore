@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Model weights / large binaries
+*.pt
+*.pth
+*.onnx
+*.engine
+*.ckpt
+
+# Logs / runtime outputs
+*.log
+logs/
+events.jsonl
+output/
+runs/
+
+# Local data / video artifacts
+data/
+videos/
+*.mp4
+*.avi
+*.mov
+
+# OpenCV / temp files
+*.tmp
+*.bak
+
+# Optional cache dirs
+.cache/
+.mypy_cache/
+.ruff_cache/
+
+# Keep repository clean
+parking_demo.mp4
